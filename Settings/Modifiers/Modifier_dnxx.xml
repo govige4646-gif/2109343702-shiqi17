@@ -1,0 +1,10 @@
+<ModifierDefs><List>
+	<Modifier Name="dnxx_17" Type="Normal">
+		<DisplayName>dnxx</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+	</Modifier>
+</List></ModifierDefs>

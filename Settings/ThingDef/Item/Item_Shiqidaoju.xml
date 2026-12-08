@@ -1,0 +1,38 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_xdkzq" Parent="ToolBase">
+	<ThingName>行动控制器</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_shixiazi01</TexPath>
+	<TexScale>1</TexScale>
+	<Desc>行动控制器：点击右键使用切换角色行动模式（工作/修炼）</Desc>
+	<Flammability><!--可燃性-->
+		<Flammability>0</Flammability>
+	</Flammability>
+	
+	<Item Kind="Equipment">
+		<FabaoSuffix>行动控制器</FabaoSuffix><!--法宝后缀-->
+		<PhysicalLables>
+			<li>GreatThing_AttackLow</li>
+			<li>GreatThing_Ling</li>
+			<li>Soft2</li>
+		</PhysicalLables>
+		
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<StuffCategories><!--制造材料-->
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "RockBlock"/>
+				<Stuff name = "WoodBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount><!--需要数量-->
+			<CostItems>
+				<Item name = "Item_LingCrystal" count = "10"/>
+			</CostItems>
+		</BeMade> 
+		<UseLua>GameMain:GetMod('Lua_dnxx'):Kongzhiqi()</UseLua>
+	</Item>
+	</ThingDef>
+</List></ThingDefs>
